@@ -1,3 +1,7 @@
+# ⚠️ Moved
+
+This repository has moved to the FBS monorepo: https://github.com/i-got-this-faa/fbs (folder `fbs-cli/`). This repo is archived and read-only.
+
 # FBS CLI
 
 A small, script-friendly Rust CLI for uploading files to `fbs-core` and printing signed public links.
